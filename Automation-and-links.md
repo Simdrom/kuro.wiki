@@ -61,6 +61,8 @@ Links from other programs must match one of the known forms; anything else is ig
 
 ## Coming from a phone app
 
+Kuro started from ManGo, the iOS app by RocketScience IT. This is how its phone features carry over to the desktop.
+
 | On a phone | In Kuro |
 | --- | --- |
 | Home screen widgets | Always-on-top desktop widget |

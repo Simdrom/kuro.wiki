@@ -4,7 +4,9 @@
 
 **Is Kuro free?** Yes, with no ads and no analytics.
 
-**Is it official?** No. Kuro is an independent project, not affiliated with AniList, MyAnimeList, Crunchyroll, Netflix, Amazon or ManGo.
+**Is it official?** No. Kuro is an independent project, not affiliated with AniList, MyAnimeList, Crunchyroll, Netflix, Amazon or RocketScience IT.
+
+**Where does the idea come from?** From **ManGo**, the anime and manga tracker for iOS made by RocketScience IT. Its design was the starting point for Kuro, rebuilt from scratch for Windows without any of its code or artwork.
 
 **Does it work on macOS or Linux?** No. Kuro is made for Windows: notifications, the Credential Manager, the setup and `kuro://` links are Windows features.
 

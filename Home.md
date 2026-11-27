@@ -6,7 +6,9 @@ Kuro is an unofficial anime and manga tracker for Windows, written in Rust. It w
 
 ![Your anime list with a title open beside it](https://raw.githubusercontent.com/Simdrom/kuro/develop/docs/screenshots/list-and-detail.png)
 
-> Independent project. Not affiliated with ManGo, RocketScience IT, AniList, MyAnimeList, Crunchyroll, Netflix or Amazon, and built without any of their code or artwork.
+Kuro is inspired by **ManGo**, the anime and manga tracker for iOS made by RocketScience IT: its design was the starting point for this app.
+
+> Independent project. Not affiliated with RocketScience IT, AniList, MyAnimeList, Crunchyroll, Netflix or Amazon, and built without any of their code or artwork.
 
 ## Using Kuro
 
