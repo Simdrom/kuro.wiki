@@ -1,0 +1,1 @@
+Kuro is an independent project, not affiliated with AniList, MyAnimeList or any streaming platform. · [Repository](https://github.com/Simdrom/kuro) · [Releases](https://github.com/Simdrom/kuro/releases) · [Report a vulnerability](https://github.com/Simdrom/kuro/security/advisories/new)
